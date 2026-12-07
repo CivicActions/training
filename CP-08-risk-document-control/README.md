@@ -93,7 +93,7 @@ Risk isn't static — it changes as systems, threats, and business conditions ev
 A risk assessment identifies a High residual risk for a system you own. Who must approve acceptance of this risk?
 
 - [( )] You (the System Owner)
-- [(X)] The CISO
+- [(X)] The CISO, CTO or CEO
 - [( )] Any manager on the team
 - [( )] The risk is automatically accepted if documented
 ***
@@ -128,24 +128,19 @@ Every Controlled Document gets a data classification:
 
 ### Version Control
 
-CivicActions uses a clear versioning system:
+Effective Controlled Documents will have version numbers and the status will be marked as “Published”. 
 
-| Version type | When to use it | Examples |
-|-------------|---------------|---------|
-| **Major** | Significant content or scope changes | New section added, policy requirement changed |
-| **Minor** | Small corrections | Typos fixed, broken links updated, formatting improved |
+One critical rule: **Controlled Documents are immutable**. You don't edit a live document — you create a new draft, get it approved, and publish a new version.
 
-One critical rule: **effective Controlled Documents are immutable**. You don't edit a live document — you create a new draft, get it approved, and publish a new version.
-
-> **Example:** The Access Control Policy is currently at version 2.0. Someone notices that a referenced Confluence link is broken and a section heading has a typo. They don't edit version 2.0 directly — they submit a Document Change Request through the Compliance Jira board. The Document Controller creates a draft (version 2.1), the Responsible Person reviews it, and once approved, 2.1 becomes the new controlled copy. Version 2.0 is archived, not modified.
+> **Example:** The Access Control Policy is currently at version 2. Someone notices that a referenced Confluence link is broken and a section heading has a typo. They don't edit version 2 directly — they submit a Document Change Request through the Compliance Jira board. The Document Controller creates a draft, the Responsible Person reviews it, and once approved, version 3 becomes the new controlled copy. Version 2 is archived, not modified.
 
 ### Change Request Process
 
 To change a Controlled Document:
 
-1. **Submit** a request through the **Compliance Jira board**
-2. The document goes through the workflow: **Draft → Feedback → Approval → Distribution**
-3. The approved version becomes the new **controlled copy**
+1. **Submit** a document change request through the **Compliance Jira board**
+2. The document goes through the workflow: **Draft → In Review → Approval → Published**
+3. The published version becomes the new **Controlled Document**
 
 ### Training Coordination
 
@@ -165,15 +160,15 @@ All Controlled Documents are reviewed annually by default:
 
 ### Module B Quiz
 
-A colleague submits a change to a Controlled Document that corrects a typo and updates a broken link. How is this version classified?
+You notice a typo and a broken link in a Published Controlled Document. What is the right way to fix it?
 
-- [( )] Major version — all changes are major
-- [(X)] Minor version — typos, link updates, and formatting are minor changes
-- [( )] No version change needed for typos
-- [( )] Emergency version — broken links need immediate fixes
+- [( )] Edit the published document directly — typos and broken links don't need a formal change request
+- [(X)] Submit a Document Change Request through the Compliance Jira board so a new draft can go through review, approval, and publication as a new version
+- [( )] Leave a comment on the document and wait until the next annual review to fix it
+- [( )] Email the corrected text to the team and ask the Document Controller to overwrite the current version
 ***
 
-**Correct!** Typos, broken links, and formatting corrections are minor version changes. Major versions are reserved for significant content or scope changes. And no, you can't skip versioning entirely — even small corrections create a new version because effective Controlled Documents are immutable.
+**Correct!** Controlled Documents are immutable — you never edit or overwrite a published version, even for small fixes like typos or broken links. Every change goes through a Document Change Request on the Compliance Jira board (Draft → In Review → Approval → Published), producing a new version while the previous version is archived.
 
 ***
 
@@ -200,7 +195,7 @@ Congratulations — you've finished **Risk Management and Document Control**!
 Here's what you covered:
 
 1. **Risk management** — CIA matrix, 3×3 risk scale, treatment options, acceptance authority (System Owner → CISO → CEO), Risk Register and POA&Ms, annual review
-2. **Document control** — identification, classification, version control (major vs. minor), change request process, training coordination, annual review
+2. **Document control** — identification, classification, version control, change request process, training coordination, annual review
 
 **Remember the essentials:**
 
