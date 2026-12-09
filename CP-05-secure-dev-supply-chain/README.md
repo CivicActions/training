@@ -237,14 +237,24 @@ Your SSH keys and API tokens are as sensitive as passwords.
 
 > **A leaked API token is an open door.** Treat your keys with the same care as your password — and rotate them regularly even if you don't think they've been exposed.
 
+### Secrets Management
+
+Our goal is to remove secrets from the Desktop and shell environments whenever possible. If you have a `.env` file, access credentials, database passwords, API tokens or SSH keys in text files, move them into the secure macOS keychain using these CivicActions preferred tools (some client workflows may be excepted):
+
+- [keychain-cli](https://github.com/CivicActions/keychain-cli) manages local environment variables (e.g. in `.env` files) including access credentials, database passwords and API tokens.
+
+- [Secretive](https://civicactions.atlassian.net/wiki/spaces/ITSM/pages/525926407/MacOS+SSH+Git+signing+with+Secretive) is manages SSH keys, and is used for commit signing (Github, Gitlab) and other remote server access.
+
+See also: [engineering/security-compliance/#secrets-management](https://guidebook.civicactions.com/en/latest/practice-areas/engineering/security-compliance/#secrets-management) in the Guidebook.
+
 ### Signed Commits
 
 Signed commits help prove that a repository change really came from the person listed as the author.
 
 * **All repository commits must be signed** unless a specific exception has been granted.
-* Configure Git to sign commits by default before contributing to CivicActions repositories.
+* Configure Git to sign commits by default before contributing to CivicActions or client repositories.
 * Use your own signing key — never share signing keys or commit under someone else’s identity.
-* Follow the [CivicActions commit-signing instructions](https://guidebook.civicactions.com/en/latest/practice-areas/engineering/git/#commit-signing) for setting up GPG keys and adding them to GitHub and GitLab.
+* Refer to the [Secretive](https://civicactions.atlassian.net/wiki/spaces/ITSM/pages/525926407/MacOS+SSH+Git+signing+with+Secretive) or [CivicActions commit-signing](https://guidebook.civicactions.com/en/latest/practice-areas/engineering/git/#commit-signing) instructions for more information.
 
 > **Unsigned commits weaken trust in the code history.** Signed commits support accountability, traceability, and non-repudiation for code changes.
 
